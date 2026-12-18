@@ -13,6 +13,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0066-plus-one](https://github.com/avnee888/Problems-Solved/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/avnee888/Problems-Solved/tree/master/0070-climbing-stairs) |
 | [0166-fraction-to-recurring-decimal](https://github.com/avnee888/Problems-Solved/tree/master/0166-fraction-to-recurring-decimal) |
+| [0202-happy-number](https://github.com/avnee888/Problems-Solved/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/avnee888/Problems-Solved/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/avnee888/Problems-Solved/tree/master/0279-perfect-squares) |
 | [0357-count-numbers-with-unique-digits](https://github.com/avnee888/Problems-Solved/tree/master/0357-count-numbers-with-unique-digits) |
@@ -236,6 +237,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0133-clone-graph](https://github.com/avnee888/Problems-Solved/tree/master/0133-clone-graph) |
 | [0166-fraction-to-recurring-decimal](https://github.com/avnee888/Problems-Solved/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/avnee888/Problems-Solved/tree/master/0187-repeated-dna-sequences) |
+| [0202-happy-number](https://github.com/avnee888/Problems-Solved/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/avnee888/Problems-Solved/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/avnee888/Problems-Solved/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/avnee888/Problems-Solved/tree/master/0347-top-k-frequent-elements) |
@@ -278,6 +280,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0031-next-permutation](https://github.com/avnee888/Problems-Solved/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/avnee888/Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/avnee888/Problems-Solved/tree/master/0125-valid-palindrome) |
+| [0202-happy-number](https://github.com/avnee888/Problems-Solved/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/avnee888/Problems-Solved/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/avnee888/Problems-Solved/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/avnee888/Problems-Solved/tree/master/0455-assign-cookies) |
@@ -371,6 +374,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/avnee888/Problems-Solved/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/avnee888/Problems-Solved/tree/master/0287-find-the-duplicate-number) |
 ## Sliding Window
 |  |

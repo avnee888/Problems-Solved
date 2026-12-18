@@ -10,6 +10,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0009-palindrome-number](https://github.com/avnee888/Problems-Solved/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/avnee888/Problems-Solved/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/avnee888/Problems-Solved/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/avnee888/Problems-Solved/tree/master/0029-divide-two-integers) |
 | [0060-permutation-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/avnee888/Problems-Solved/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/avnee888/Problems-Solved/tree/master/0070-climbing-stairs) |
@@ -329,6 +330,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/avnee888/Problems-Solved/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/avnee888/Problems-Solved/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/avnee888/Problems-Solved/tree/master/0187-repeated-dna-sequences) |

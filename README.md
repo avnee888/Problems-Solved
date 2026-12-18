@@ -42,6 +42,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0063-unique-paths-ii](https://github.com/avnee888/Problems-Solved/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/avnee888/Problems-Solved/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/avnee888/Problems-Solved/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/avnee888/Problems-Solved/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0128-longest-consecutive-sequence) |
@@ -115,6 +116,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0039-combination-sum](https://github.com/avnee888/Problems-Solved/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/avnee888/Problems-Solved/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/avnee888/Problems-Solved/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/avnee888/Problems-Solved/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/avnee888/Problems-Solved/tree/master/0131-palindrome-partitioning) |
@@ -292,6 +294,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/avnee888/Problems-Solved/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/avnee888/Problems-Solved/tree/master/0187-repeated-dna-sequences) |
 | [0287-find-the-duplicate-number](https://github.com/avnee888/Problems-Solved/tree/master/0287-find-the-duplicate-number) |

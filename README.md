@@ -25,6 +25,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | ------- |
 | [0011-container-with-most-water](https://github.com/avnee888/Problems-Solved/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/avnee888/Problems-Solved/tree/master/0014-longest-common-prefix) |
+| [0016-3sum-closest](https://github.com/avnee888/Problems-Solved/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avnee888/Problems-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/avnee888/Problems-Solved/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/avnee888/Problems-Solved/tree/master/0039-combination-sum) |
@@ -208,6 +209,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/avnee888/Problems-Solved/tree/master/0016-3sum-closest) |
 | [0147-insertion-sort-list](https://github.com/avnee888/Problems-Solved/tree/master/0147-insertion-sort-list) |
 | [0242-valid-anagram](https://github.com/avnee888/Problems-Solved/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/avnee888/Problems-Solved/tree/master/0347-top-k-frequent-elements) |
@@ -228,6 +230,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/avnee888/Problems-Solved/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/avnee888/Problems-Solved/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/avnee888/Problems-Solved/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avnee888/Problems-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/avnee888/Problems-Solved/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/avnee888/Problems-Solved/tree/master/0042-trapping-rain-water) |

@@ -111,6 +111,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0022-generate-parentheses](https://github.com/avnee888/Problems-Solved/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avnee888/Problems-Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/avnee888/Problems-Solved/tree/master/0043-multiply-strings) |
+| [0058-length-of-last-word](https://github.com/avnee888/Problems-Solved/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/avnee888/Problems-Solved/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/avnee888/Problems-Solved/tree/master/0125-valid-palindrome) |

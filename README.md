@@ -106,6 +106,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0014-longest-common-prefix](https://github.com/avnee888/Problems-Solved/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/avnee888/Problems-Solved/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/avnee888/Problems-Solved/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/avnee888/Problems-Solved/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/avnee888/Problems-Solved/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/avnee888/Problems-Solved/tree/master/0125-valid-palindrome) |
@@ -127,6 +128,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/avnee888/Problems-Solved/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/avnee888/Problems-Solved/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/avnee888/Problems-Solved/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/avnee888/Problems-Solved/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/avnee888/Problems-Solved/tree/master/0046-permutations) |
@@ -203,6 +205,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/avnee888/Problems-Solved/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/avnee888/Problems-Solved/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/avnee888/Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/avnee888/Problems-Solved/tree/master/0055-jump-game) |
@@ -490,6 +493,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/avnee888/Problems-Solved/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/avnee888/Problems-Solved/tree/master/0022-generate-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/avnee888/Problems-Solved/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/avnee888/Problems-Solved/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/avnee888/Problems-Solved/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |

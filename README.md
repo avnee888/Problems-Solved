@@ -33,6 +33,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0040-combination-sum-ii](https://github.com/avnee888/Problems-Solved/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/avnee888/Problems-Solved/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/avnee888/Problems-Solved/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/avnee888/Problems-Solved/tree/master/0046-permutations) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
@@ -171,6 +172,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/avnee888/Problems-Solved/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/avnee888/Problems-Solved/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
 | [0070-climbing-stairs](https://github.com/avnee888/Problems-Solved/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/avnee888/Problems-Solved/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/avnee888/Problems-Solved/tree/master/0131-palindrome-partitioning) |
@@ -262,6 +264,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/avnee888/Problems-Solved/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
 | [0376-wiggle-subsequence](https://github.com/avnee888/Problems-Solved/tree/master/0376-wiggle-subsequence) |
 | [0455-assign-cookies](https://github.com/avnee888/Problems-Solved/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/avnee888/Problems-Solved/tree/master/0621-task-scheduler) |

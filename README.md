@@ -39,6 +39,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0055-jump-game](https://github.com/avnee888/Problems-Solved/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/avnee888/Problems-Solved/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/avnee888/Problems-Solved/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/avnee888/Problems-Solved/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0128-longest-consecutive-sequence) |
@@ -135,6 +136,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | ------- |
 | [0054-spiral-matrix](https://github.com/avnee888/Problems-Solved/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/avnee888/Problems-Solved/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/avnee888/Problems-Solved/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/avnee888/Problems-Solved/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/avnee888/Problems-Solved/tree/master/0221-maximal-square) |
@@ -181,6 +183,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/avnee888/Problems-Solved/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/avnee888/Problems-Solved/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/avnee888/Problems-Solved/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/avnee888/Problems-Solved/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/avnee888/Problems-Solved/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/avnee888/Problems-Solved/tree/master/0131-palindrome-partitioning) |

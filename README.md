@@ -35,6 +35,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0042-trapping-rain-water](https://github.com/avnee888/Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/avnee888/Problems-Solved/tree/master/0046-permutations) |
+| [0054-spiral-matrix](https://github.com/avnee888/Problems-Solved/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0128-longest-consecutive-sequence) |
@@ -129,6 +130,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/avnee888/Problems-Solved/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/avnee888/Problems-Solved/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/avnee888/Problems-Solved/tree/master/0221-maximal-square) |
@@ -366,6 +368,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/avnee888/Problems-Solved/tree/master/0054-spiral-matrix) |
 | [1806-minimum-number-of-operations-to-reinitialize-a-permutation](https://github.com/avnee888/Problems-Solved/tree/master/1806-minimum-number-of-operations-to-reinitialize-a-permutation) |
 ## Trie
 |  |

@@ -12,6 +12,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0060-permutation-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/avnee888/Problems-Solved/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/avnee888/Problems-Solved/tree/master/0070-climbing-stairs) |
+| [0166-fraction-to-recurring-decimal](https://github.com/avnee888/Problems-Solved/tree/master/0166-fraction-to-recurring-decimal) |
 | [0204-count-primes](https://github.com/avnee888/Problems-Solved/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/avnee888/Problems-Solved/tree/master/0279-perfect-squares) |
 | [0357-count-numbers-with-unique-digits](https://github.com/avnee888/Problems-Solved/tree/master/0357-count-numbers-with-unique-digits) |
@@ -105,6 +106,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/avnee888/Problems-Solved/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/avnee888/Problems-Solved/tree/master/0131-palindrome-partitioning) |
+| [0166-fraction-to-recurring-decimal](https://github.com/avnee888/Problems-Solved/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/avnee888/Problems-Solved/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/avnee888/Problems-Solved/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/avnee888/Problems-Solved/tree/master/0242-valid-anagram) |
@@ -232,6 +234,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/avnee888/Problems-Solved/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/avnee888/Problems-Solved/tree/master/0133-clone-graph) |
+| [0166-fraction-to-recurring-decimal](https://github.com/avnee888/Problems-Solved/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/avnee888/Problems-Solved/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/avnee888/Problems-Solved/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/avnee888/Problems-Solved/tree/master/0242-valid-anagram) |

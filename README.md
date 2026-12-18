@@ -14,6 +14,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0043-multiply-strings](https://github.com/avnee888/Problems-Solved/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/avnee888/Problems-Solved/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/avnee888/Problems-Solved/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/avnee888/Problems-Solved/tree/master/0070-climbing-stairs) |
 | [0166-fraction-to-recurring-decimal](https://github.com/avnee888/Problems-Solved/tree/master/0166-fraction-to-recurring-decimal) |
 | [0202-happy-number](https://github.com/avnee888/Problems-Solved/tree/master/0202-happy-number) |
@@ -112,6 +113,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avnee888/Problems-Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/avnee888/Problems-Solved/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/avnee888/Problems-Solved/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/avnee888/Problems-Solved/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/avnee888/Problems-Solved/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/avnee888/Problems-Solved/tree/master/0125-valid-palindrome) |
@@ -334,6 +336,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/avnee888/Problems-Solved/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/avnee888/Problems-Solved/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/avnee888/Problems-Solved/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/avnee888/Problems-Solved/tree/master/0187-repeated-dna-sequences) |
@@ -428,6 +431,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | ------- |
 | [0043-multiply-strings](https://github.com/avnee888/Problems-Solved/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/avnee888/Problems-Solved/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/avnee888/Problems-Solved/tree/master/0067-add-binary) |
 | [1806-minimum-number-of-operations-to-reinitialize-a-permutation](https://github.com/avnee888/Problems-Solved/tree/master/1806-minimum-number-of-operations-to-reinitialize-a-permutation) |
 ## Trie
 |  |

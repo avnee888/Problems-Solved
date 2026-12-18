@@ -36,6 +36,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/avnee888/Problems-Solved/tree/master/0046-permutations) |
 | [0054-spiral-matrix](https://github.com/avnee888/Problems-Solved/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/avnee888/Problems-Solved/tree/master/0055-jump-game) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0128-longest-consecutive-sequence) |
@@ -175,6 +176,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0005-longest-palindromic-substring](https://github.com/avnee888/Problems-Solved/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/avnee888/Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/avnee888/Problems-Solved/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/avnee888/Problems-Solved/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/avnee888/Problems-Solved/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/avnee888/Problems-Solved/tree/master/0131-palindrome-partitioning) |
@@ -267,6 +269,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | ------- |
 | [0011-container-with-most-water](https://github.com/avnee888/Problems-Solved/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/avnee888/Problems-Solved/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/avnee888/Problems-Solved/tree/master/0055-jump-game) |
 | [0376-wiggle-subsequence](https://github.com/avnee888/Problems-Solved/tree/master/0376-wiggle-subsequence) |
 | [0455-assign-cookies](https://github.com/avnee888/Problems-Solved/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/avnee888/Problems-Solved/tree/master/0621-task-scheduler) |

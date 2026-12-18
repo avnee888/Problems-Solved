@@ -351,10 +351,12 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/avnee888/Problems-Solved/tree/master/0024-swap-nodes-in-pairs) |
 | [0060-permutation-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0060-permutation-sequence) |
 ## Linked List
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/avnee888/Problems-Solved/tree/master/0024-swap-nodes-in-pairs) |
 | [0147-insertion-sort-list](https://github.com/avnee888/Problems-Solved/tree/master/0147-insertion-sort-list) |
 ## Knapsack Problem
 |  |

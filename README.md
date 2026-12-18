@@ -37,6 +37,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0046-permutations](https://github.com/avnee888/Problems-Solved/tree/master/0046-permutations) |
 | [0054-spiral-matrix](https://github.com/avnee888/Problems-Solved/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/avnee888/Problems-Solved/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/avnee888/Problems-Solved/tree/master/0057-insert-interval) |
 | [0079-word-search](https://github.com/avnee888/Problems-Solved/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/avnee888/Problems-Solved/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/avnee888/Problems-Solved/tree/master/0128-longest-consecutive-sequence) |
